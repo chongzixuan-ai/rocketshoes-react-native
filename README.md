@@ -79,11 +79,11 @@ $ react-native run-android
 ```
 
 ## :memo: License
-This project is under the MIT license. See the [LICENSE](https://github.com/lukemorales/rocketshoes-react-native/blob/master/LICENSE) for more information.
+This project is under the MIT license. See the [LICENSE](https://github.com/chongzixuan-ai/rocketshoes-react-native)) for more information.
 
 ---
 
-Made with ♥ by Luke Morales :wave: [Get in touch!](https://www.linkedin.com/in/lukemorales/)
+Made with ♥ by Luke Morales
 
 [nodejs]: https://nodejs.org/
 [yarn]: https://yarnpkg.com/
